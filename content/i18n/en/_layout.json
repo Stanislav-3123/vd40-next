@@ -1,0 +1,14 @@
+{
+    "header": {
+        "nav": [
+            {
+                "title": "Contacts",
+                "link": "/"
+            }
+        ],
+        "logoCaption": "Lube for\niGaming"
+    },
+    "footer": {
+        "rights": "VD40. All rights registered."
+    }
+}

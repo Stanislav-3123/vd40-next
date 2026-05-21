@@ -1,0 +1,72 @@
+{
+    "hero": {
+        "experience": "More than 2 years in the market of attracting traffic for iGaming projects"
+    },
+    "writeToUs": {
+        "telegramm": "Write to us"
+    },
+    "metrics": {
+        "deposits": "deposits monthly",
+        "countries": "countries",
+        "ages": "years on the market"
+    },
+    "whyUs": {
+        "title": "Why choose us?",
+        "choiceUs": "Large companies choose us because we offer solutions that promote growth and success. Our experience, professionalism and innovative approaches make us a reliable partner. We create individual strategies tailored to the specific needs and goals of each client.",
+        "ourTeam": "Our team is ready to solve the most complex problems and deliver results. With us, large companies achieve outstanding results and leave competitors behind.",
+        "workOnly": "Great experience the most complex verticals",
+        "experience": "for 2+ years of work"
+    },
+    "ourSources": {
+        "title": "Our sources"
+    },
+    "career": {
+        "title": "Career with us",
+        "join": "Join us and become part of a team where we provide everything you need to successfully test new niches, generate traffic and maximize income.",
+        "team": "We share proven strategies, establish profitable relationships with advertisers, and automate routines so you can focus on growth and earnings. In our team, every employee grows, develops and achieves financial success. Join us and create your own path to success!"
+    },
+    "careerCta": {
+        "dream": "Developer/Media Buyer?\nGet your dream job!"
+    },
+    "workspace": {
+        "title": "Space for work and relaxation"
+    },
+    "resting": {
+        "mainTitle": "Having a great time",
+        "items": [
+            {
+                "title": "New Year's corporate party 2021. Sochi",
+                "image": "/images/Rectangle 1.jpg"
+            },
+            {
+                "title": "New Year's corporate party 2021. Sochi",
+                "image": "/images/Rectangle 2.jpg"
+            },
+            {
+                "title": "New Year's corporate party 2021. Sochi",
+                "image": "/images/Rectangle 3.jpg"
+            },
+            {
+                "title": "Summer corporate party 2023. Rostov-on-Don",
+                "image": "/images/Rectangle 4.jpg"
+            },
+            {
+                "title": "Summer corporate party 2023. Rostov-on-Don",
+                "image": "/images/Rectangle 5.jpg"
+            },
+            {
+                "title": "Summer corporate party 2023. Rostov-on-Don",
+                "image": "/images/Rectangle 6.jpg"
+            }
+        ]
+    },
+    "clients": {
+        "title": "Our clients are incredibly ambitious"
+    },
+    "coolProducts": {
+        "title": "We work with cool products",
+        "description1": "Media buying as we perform it is",
+        "description2": "the art of achieving results.",
+        "description3": "We are a cool team that knows how to make your advertising stand out."
+    }
+}
